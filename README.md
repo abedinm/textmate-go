@@ -39,7 +39,6 @@ release.
 - [Concurrency](#concurrency)
 - [Binary size](#binary-size)
 - [Embedded grammars](#embedded-grammars)
-- [Used by](#used-by)
 - [Regex compatibility](#regex-compatibility)
 - [Performance](#performance)
 - [Verification](#verification)
@@ -415,16 +414,6 @@ Canonical IDs, aliases, filename mappings, scopes, source revisions, and
 licenses are listed in [`grammars/MANIFEST.md`](grammars/MANIFEST.md).
 [`grammars/README.md`](grammars/README.md) explains how the set was chosen and
 how to regenerate it. GPL-licensed grammars are excluded.
-
-## Used by
-
-- [ttt](https://github.com/eugenioenko/ttt), a terminal text editor
-- [vl](https://github.com/foursmith/vl), a terminal code viewer and editor
-- [Onix](https://github.com/onix-engine/onix), a 2D and 3D game engine
-- [Pencode](https://github.com/pencode-labs/pencode), a desktop code editor
-  built on Onix
-
-Using textmate-go? Open a pull request to add your project.
 
 ## Regex compatibility
 
