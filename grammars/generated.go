@@ -1611,6 +1611,7 @@ var generatedExtensions = map[string]string{
 }
 var generatedFilenames = map[string]string{
 	".bashrc":        "source.shell",
+	".editorconfig":  "source.ini",
 	".env":           "source.dotenv",
 	".profile":       "source.shell",
 	".zshrc":         "source.shell",

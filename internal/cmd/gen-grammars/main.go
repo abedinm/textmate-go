@@ -602,6 +602,7 @@ func writeGeneratedGo(path, revision string, grammars []grammarMetadata) error {
 		".bashrc":        {ScopeName: "source.shell", Priority: 100},
 		".zshrc":         {ScopeName: "source.shell", Priority: 100},
 		".profile":       {ScopeName: "source.shell", Priority: 100},
+		".editorconfig":  {ScopeName: "source.ini", Priority: 100},
 	}
 	reviewedExtensions := map[string]candidate{
 		"m":   {ScopeName: "source.objc", Priority: 100},
